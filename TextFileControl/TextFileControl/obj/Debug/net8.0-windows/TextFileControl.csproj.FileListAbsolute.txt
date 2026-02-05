@@ -1,0 +1,17 @@
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\bin\Debug\net8.0-windows\TextFileControl.exe
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\bin\Debug\net8.0-windows\TextFileControl.deps.json
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\bin\Debug\net8.0-windows\TextFileControl.runtimeconfig.json
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\bin\Debug\net8.0-windows\TextFileControl.dll
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\bin\Debug\net8.0-windows\TextFileControl.pdb
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.Form1.resources
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.csproj.GenerateResource.cache
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.AssemblyInfoInputs.cache
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.AssemblyInfo.cs
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.csproj.CoreCompileInputs.cache
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.sourcelink.json
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.dll
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\refint\TextFileControl.dll
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.pdb
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\TextFileControl.genruntimeconfig.cache
+C:\Users\josel\Source\Repos\TextFileControl\TextFileControl\obj\Debug\net8.0-windows\ref\TextFileControl.dll
